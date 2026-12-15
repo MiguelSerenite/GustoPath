@@ -1,0 +1,327 @@
+{
+  "timestamp_utc": "2026-12-15T20:18:45.142617+00:00",
+  "macro": {
+    "status": "ROUGE",
+    "hyg_last": 76.11,
+    "hyg_sma100": 76.97
+  },
+  "signals_complete": [],
+  "breakouts_no_volume": [],
+  "watchlist": [
+    {
+      "ticker": "GKOS",
+      "price": 265.9,
+      "mom_3m": 0.6266,
+      "mom_6m": 1.085,
+      "stop": 232.45,
+      "risk_pct": 0.1258,
+      "atr14": 11.15,
+      "sma50": 222.75,
+      "sma200": 161.96,
+      "dist_hh60": -0.0377,
+      "dvol_m": 335.4,
+      "vol_ratio": 0.29
+    },
+    {
+      "ticker": "PTC",
+      "price": 196.44,
+      "mom_3m": 0.4977,
+      "mom_6m": 0.6622,
+      "stop": 194.27,
+      "risk_pct": 0.0111,
+      "atr14": 0.72,
+      "sma50": 195.22,
+      "sma200": 153.04,
+      "dist_hh60": -0.0036,
+      "dvol_m": 276.4,
+      "vol_ratio": 0.57
+    },
+    {
+      "ticker": "BIIB",
+      "price": 295.31,
+      "mom_3m": 0.3671,
+      "mom_6m": 0.5097,
+      "stop": 259.23,
+      "risk_pct": 0.1222,
+      "atr14": 12.03,
+      "sma50": 256.34,
+      "sma200": 214.09,
+      "dist_hh60": -0.05,
+      "dvol_m": 412.0,
+      "vol_ratio": 0.54
+    },
+    {
+      "ticker": "REGN",
+      "price": 1015.97,
+      "mom_3m": 0.3129,
+      "mom_6m": 0.6563,
+      "stop": 940.13,
+      "risk_pct": 0.0747,
+      "atr14": 25.28,
+      "sma50": 904.83,
+      "sma200": 768.06,
+      "dist_hh60": -0.0487,
+      "dvol_m": 834.9,
+      "vol_ratio": 0.41
+    },
+    {
+      "ticker": "OPCH",
+      "price": 31.5,
+      "mom_3m": 0.2872,
+      "mom_6m": 0.4569,
+      "stop": 31.17,
+      "risk_pct": 0.0103,
+      "atr14": 0.11,
+      "sma50": 31.47,
+      "sma200": 25.85,
+      "dist_hh60": -0.0126,
+      "dvol_m": 84.1,
+      "vol_ratio": 1.16
+    },
+    {
+      "ticker": "AMGN",
+      "price": 465.98,
+      "mom_3m": 0.2453,
+      "mom_6m": 0.3553,
+      "stop": 432.94,
+      "risk_pct": 0.0709,
+      "atr14": 11.01,
+      "sma50": 452.12,
+      "sma200": 387.2,
+      "dist_hh60": -0.0462,
+      "dvol_m": 1253.0,
+      "vol_ratio": 0.55
+    },
+    {
+      "ticker": "DIS",
+      "price": 131.26,
+      "mom_3m": 0.2269,
+      "mom_6m": 0.306,
+      "stop": 123.9,
+      "risk_pct": 0.0561,
+      "atr14": 2.46,
+      "sma50": 118.53,
+      "sma200": 105.63,
+      "dist_hh60": -0.0196,
+      "dvol_m": 1645.0,
+      "vol_ratio": 0.6
+    }
+  ],
+  "early_signals": [],
+  "early_watchlist": [
+    {
+      "ticker": "GKOS",
+      "price": 265.9,
+      "mom_3m": 0.6266,
+      "vs_ath": -0.0377,
+      "stop": 232.45,
+      "atr14": 11.15,
+      "sma50": 222.75,
+      "dist_52w": -0.0377
+    },
+    {
+      "ticker": "PTC",
+      "price": 196.44,
+      "mom_3m": 0.4977,
+      "vs_ath": -0.1058,
+      "stop": 194.27,
+      "atr14": 0.72,
+      "sma50": 195.22,
+      "dist_52w": -0.0036
+    },
+    {
+      "ticker": "LSCC",
+      "price": 157.82,
+      "mom_3m": 0.4844,
+      "vs_ath": -0.0329,
+      "stop": 122.99,
+      "atr14": 11.61,
+      "sma50": 116.22,
+      "dist_52w": -0.0329
+    },
+    {
+      "ticker": "EXPO",
+      "price": 92.74,
+      "mom_3m": 0.3682,
+      "vs_ath": -0.0251,
+      "stop": 86.89,
+      "atr14": 1.95,
+      "sma50": 83.34,
+      "dist_52w": -0.0251
+    },
+    {
+      "ticker": "BIIB",
+      "price": 295.31,
+      "mom_3m": 0.3671,
+      "vs_ath": -0.05,
+      "stop": 259.23,
+      "atr14": 12.03,
+      "sma50": 256.34,
+      "dist_52w": -0.05
+    },
+    {
+      "ticker": "REGN",
+      "price": 1015.97,
+      "mom_3m": 0.3129,
+      "vs_ath": -0.0487,
+      "stop": 940.13,
+      "atr14": 25.28,
+      "sma50": 904.83,
+      "dist_52w": -0.0487
+    },
+    {
+      "ticker": "AMGN",
+      "price": 465.98,
+      "mom_3m": 0.2453,
+      "vs_ath": -0.0462,
+      "stop": 432.94,
+      "atr14": 11.01,
+      "sma50": 452.12,
+      "dist_52w": -0.0462
+    },
+    {
+      "ticker": "LIVN",
+      "price": 97.45,
+      "mom_3m": 0.2412,
+      "vs_ath": -0.029,
+      "stop": 89.89,
+      "atr14": 2.52,
+      "sma50": 87.78,
+      "dist_52w": -0.029
+    },
+    {
+      "ticker": "YUM",
+      "price": 169.65,
+      "mom_3m": 0.2353,
+      "vs_ath": -0.0116,
+      "stop": 160.81,
+      "atr14": 2.95,
+      "sma50": 157.8,
+      "dist_52w": -0.0116
+    },
+    {
+      "ticker": "PFGC",
+      "price": 112.13,
+      "mom_3m": 0.2314,
+      "vs_ath": -0.0455,
+      "stop": 104.93,
+      "atr14": 2.4,
+      "sma50": 104.59,
+      "dist_52w": -0.0455
+    },
+    {
+      "ticker": "DIS",
+      "price": 131.26,
+      "mom_3m": 0.2269,
+      "vs_ath": -0.0196,
+      "stop": 123.9,
+      "atr14": 2.46,
+      "sma50": 118.53,
+      "dist_52w": -0.0196
+    },
+    {
+      "ticker": "ELAN",
+      "price": 27.61,
+      "mom_3m": 0.2078,
+      "vs_ath": -0.045,
+      "stop": 25.04,
+      "atr14": 0.86,
+      "sma50": 25.15,
+      "dist_52w": -0.045
+    },
+    {
+      "ticker": "HAE",
+      "price": 127.23,
+      "mom_3m": 0.1976,
+      "vs_ath": -0.0361,
+      "stop": 117.51,
+      "atr14": 3.24,
+      "sma50": 120.87,
+      "dist_52w": -0.0361
+    },
+    {
+      "ticker": "USFD",
+      "price": 110.38,
+      "mom_3m": 0.1932,
+      "vs_ath": -0.0471,
+      "stop": 103.04,
+      "atr14": 2.45,
+      "sma50": 106.33,
+      "dist_52w": -0.0471
+    },
+    {
+      "ticker": "WMG",
+      "price": 33.24,
+      "mom_3m": 0.1816,
+      "vs_ath": -0.0467,
+      "stop": 30.7,
+      "atr14": 0.85,
+      "sma50": 31.44,
+      "dist_52w": -0.0437
+    },
+    {
+      "ticker": "EW",
+      "price": 105.15,
+      "mom_3m": 0.1778,
+      "vs_ath": -0.0348,
+      "stop": 98.41,
+      "atr14": 2.25,
+      "sma50": 98.24,
+      "dist_52w": -0.0348
+    },
+    {
+      "ticker": "PG",
+      "price": 171.83,
+      "mom_3m": 0.1765,
+      "vs_ath": -0.036,
+      "stop": 165.15,
+      "atr14": 2.23,
+      "sma50": 165.29,
+      "dist_52w": -0.036
+    },
+    {
+      "ticker": "AHR",
+      "price": 62.2,
+      "mom_3m": 0.1761,
+      "vs_ath": -0.0144,
+      "stop": 58.41,
+      "atr14": 1.26,
+      "sma50": 56.55,
+      "dist_52w": -0.0144
+    },
+    {
+      "ticker": "CME",
+      "price": 314.71,
+      "mom_3m": 0.1598,
+      "vs_ath": -0.0262,
+      "stop": 300.03,
+      "atr14": 4.89,
+      "sma50": 303.41,
+      "dist_52w": -0.0262
+    },
+    {
+      "ticker": "LH",
+      "price": 375.02,
+      "mom_3m": 0.1579,
+      "vs_ath": -0.0355,
+      "stop": 354.11,
+      "atr14": 6.97,
+      "sma50": 354.7,
+      "dist_52w": -0.0355
+    },
+    {
+      "ticker": "CHD",
+      "price": 110.1,
+      "mom_3m": 0.1559,
+      "vs_ath": -0.0468,
+      "stop": 104.26,
+      "atr14": 1.95,
+      "sma50": 108.29,
+      "dist_52w": -0.0468
+    }
+  ],
+  "satellite": [],
+  "universe_size": 903,
+  "screened": 900,
+  "errors": []
+}
